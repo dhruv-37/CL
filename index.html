@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CNS Lab Record (CS-4103)</title>
+<style>
+  body { margin: 0; font-family: system-ui, -apple-system, "Segoe UI", sans-serif; background: #f4f4f4; color: #222; }
+  header { padding: 16px 24px; background: #fff; border-bottom: 1px solid #ddd; display: flex; flex-wrap: wrap; gap: 12px; align-items: center; justify-content: space-between; }
+  h1 { font-size: 18px; margin: 0; }
+  p { margin: 4px 0 0; font-size: 14px; color: #555; }
+  a.btn { background: #2b579a; color: #fff; text-decoration: none; padding: 8px 14px; border-radius: 4px; font-size: 14px; }
+  iframe { display: block; width: 100%; height: calc(100vh - 82px); border: 0; }
+</style>
+</head>
+<body>
+<header>
+  <div>
+    <h1>Cryptography and Network Security Lab Record</h1>
+    <p>CS-4103, IIIT Ranchi</p>
+  </div>
+  <a class="btn" href="CNS_Lab_Record.docx" download>Download .docx</a>
+</header>
+<iframe id="viewer" title="Lab record"></iframe>
+<script>
+  // show the Word file using Microsoft's online viewer (needs the public file URL)
+  var fileUrl = new URL("CNS_Lab_Record.docx", window.location.href).href;
+  document.getElementById("viewer").src =
+    "https://view.officeapps.live.com/op/embed.aspx?src=" + encodeURIComponent(fileUrl);
+</script>
+</body>
+</html>
